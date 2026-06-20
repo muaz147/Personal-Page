@@ -1,0 +1,84 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Body Styling */
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#1e293b,#334155);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/* Card Container */
+.profile-card{
+    background-color:whitesmoke;
+    width:420px;
+    text-align:center;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Profile Image */
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #2563eb;
+    margin-bottom:20px;
+}
+
+/* Main Heading */
+h1{
+    color:#0f172a;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+/* Sub Heading */
+h3{
+    color:#2563eb;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+/* Paragraph */
+p{
+    color:#64748b;
+    line-height:1.8;
+    margin-bottom:30px;
+    padding:0 10px;
+}
+
+/* Button Container */
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+/* Buttons */
+.buttons a{
+    text-decoration:none;
+    background-color:#2563eb;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+/* Hover Effect */
+.buttons a:hover{
+    background-color:#1d4ed8;
+    transform:translateY(-3px);
+}
